@@ -1,5 +1,4 @@
 # Getting SP_DC
-## Using Chrome or Edge, you can get SP_DC by following these steps:
 * Open Chrome or Edge and log into Spotify on [Spotify Web Client](https://open.spotify.com/)
 * Open chrome://settings/cookies/detail?site=spotify.com (for Chrome users) or edge://settings/cookies/detail?site=spotify.com (for Edge users)
 * Press the down arrow next to sp_dc
@@ -9,7 +8,6 @@
 * Press the Set button next to the SP_DC field
 
 # Getting Client ID & Client Secret
-## To get the Spotify Application Client ID & Client Secret follow the following steps:
 * Open the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard)
 * Press "Create App"
 * Under "App name" and "App description" you can input whatever you want, under "Redirect URI", input "http://localhost:5543/callback" (without quotation marks)
