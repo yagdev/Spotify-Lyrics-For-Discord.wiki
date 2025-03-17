@@ -1,4 +1,5 @@
-# Getting SP_DC
+# This guide was originally made for the parent project, but as that's no longer maintained, it serves as a tutorial for Companion Display too.
+# Getting SP_DC (Deprecated and not a field starting with Companion Display 25.4)
 * Open Microsoft Edge and log into Spotify on [Spotify Web Client](https://open.spotify.com/)
 * Open edge://settings/cookies/detail?site=spotify.com
 * Press the down arrow next to sp_dc
